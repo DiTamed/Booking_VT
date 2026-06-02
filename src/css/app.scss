@@ -1,0 +1,37 @@
+.page {
+  padding: 16px 16px 96px 16px;
+}
+body {
+  background-color: #f5f5f5;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+.section-container {
+  padding: 16px;
+  background: #ffffff;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.zaui-list-item {
+  cursor: pointer;
+}
+/* Ẩn scrollbar cho tất cả trình duyệt */
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Hoặc chỉ ẩn cho body */
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
